@@ -1,0 +1,9 @@
+{
+  "name": "小倉百人一首 暗記トレーニング",
+  "short_name": "百人一首",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf8f1",
+  "theme_color": "#173b32",
+  "lang": "ja"
+}
